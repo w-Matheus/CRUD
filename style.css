@@ -1,0 +1,87 @@
+@charset "UTF-8";
+
+
+ol li::marker {
+  color: orange;
+  font-weight: bold;
+}
+
+body{
+    font-size: 14px;
+    font-family: sans-serif;
+    background-color: blanchedalmond;
+}
+
+main {
+    background-color: white;
+    min-width: 320px;
+    max-width: 800px;
+    margin: auto;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.preparo{
+    padding: 5px;
+    border-radius: 10px;
+    width: 500px;
+    background-color: hsla(334, 41%, 64%, 0.288);
+}
+
+.preparo h2{
+    color: rgb(168, 18, 113);
+}
+
+aside li{
+    padding: 5px;
+
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  table, thead, tbody, tr, th, td {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+  }
+
+  td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    text-align: left;
+    font-weight: bold;
+  }
+}
+.nutri h2{
+    color: goldenrod;
+}
+
+main img {
+    border-radius: 5px;
+    width: 100%;
+
+}
